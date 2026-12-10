@@ -33,7 +33,7 @@ All owners are unassigned until explicitly accepted.
 | --- | --- |
 | Q1 | Map pinned upstream APIs and semantics to O1–O9; define compatibility scope and omissions. |
 | Q2 | Choose identity issuer, project policy, independent-review rules, role ownership and revocation freshness; test forged headers and cross-scope access. |
-| Q3 | Verify metadata admission atomicity, current authoritative read/session behavior, target batch rollback and an actually aborting epoch guard under concurrency. |
+| Q3 | Verify metadata admission atomicity, current authoritative read/session behavior, target batch rollback and an actually aborting grant-bound epoch guard under concurrency. Test delayed dispatch across same-incarnation epoch rollover: old grant aborts without user SQL or receipt, slot remains quarantined until safe reconciliation, and only a fresh authorized grant can use the new epoch. Qualify authoritative epoch acquisition and rollover serialization. |
 | Q4 | Establish canonical target identity and binding verification; prove target/version uniqueness, scoped receipt matching, safe handling of ambiguous in-flight work and eventual slot release. |
 | Q5 | Define and test bounded SQL allowlist/parser against reserved ledger, epoch and transaction manipulation; unresolved bypass blocks execution. |
 | Q6 | Define artifact integrity, retention, outbox delivery, scheduler replay and history bounds; evaluate relevant service limits and cost. |
