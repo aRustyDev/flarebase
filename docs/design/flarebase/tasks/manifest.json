@@ -1,0 +1,1295 @@
+{
+  "status": "in_progress",
+  "phases": [
+    {
+      "id": 1,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-01-write-01",
+      "input_revision": "7807cada4303fd769fe4e32846eeb30e45dec861",
+      "output_revision": "55718b434df8768ba433420b268119b6e110ae72"
+    },
+    {
+      "id": 2,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-02-analysis-01",
+      "input_revision": "55718b434df8768ba433420b268119b6e110ae72",
+      "output_revision": "55718b434df8768ba433420b268119b6e110ae72"
+    },
+    {
+      "id": 3,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-03-write-02",
+      "input_revision": "4d3cb12ed6d4bcabfd40137301e4af0577d369f6",
+      "output_revision": "61fedad9ea8f7bbbaf100eb74b6bb07061f399c1",
+      "review": {
+        "reviewer": "gpt-6.2-astra",
+        "verdict": "accepted",
+        "revision": "61fedad9ea8f7bbbaf100eb74b6bb07061f399c1"
+      }
+    },
+    {
+      "id": 4,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-04-write-03",
+      "input_revision": "2d5a6dfc6a9c44baa701c32ba7164e879c0eb28e",
+      "output_revision": "4c6b3d1add083f05b666477b2777c64d25fac58e",
+      "review": {
+        "reviewer": "gpt-6.2-astra",
+        "verdict": "accepted",
+        "revision": "4c6b3d1add083f05b666477b2777c64d25fac58e"
+      }
+    },
+    {
+      "id": 5,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-05-write-01",
+      "input_revision": "4c6b3d1add083f05b666477b2777c64d25fac58e",
+      "output_revision": "b066af0a0944ea07900fc062de34627d7f0378d6"
+    },
+    {
+      "id": 6,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-06-write-01",
+      "input_revision": "b066af0a0944ea07900fc062de34627d7f0378d6",
+      "output_revision": "a5af6cc88ec4383ef7689480326b963483399437"
+    },
+    {
+      "id": 7,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-07-write-02",
+      "input_revision": "8a1a64315bc27aa72a9f4e89e8eb653b11dba58b",
+      "output_revision": "a4a97ad69460d596e68acb1f789eecb9455c3a00",
+      "review": {
+        "reviewer": "gpt-6.2-astra",
+        "verdict": "accepted",
+        "revision": "a4a97ad69460d596e68acb1f789eecb9455c3a00"
+      }
+    },
+    {
+      "id": 8,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-08-write-02",
+      "input_revision": "2e7858bf07ad46b676b0a7dac4a4850c5f41131e",
+      "output_revision": "7779ed384b30bf4f2709325adcbaeb76b9b07800",
+      "review": {
+        "reviewer": "gpt-6.2-astra",
+        "verdict": "accepted",
+        "revision": "7779ed384b30bf4f2709325adcbaeb76b9b07800"
+      }
+    },
+    {
+      "id": 9,
+      "status": "complete",
+      "attempt_id": "20261209-flarebase-09-write-01",
+      "input_revision": "7779ed384b30bf4f2709325adcbaeb76b9b07800",
+      "output_revision": "234919e2beea534403bc87dca42d25df60aaf0d0"
+    },
+    {
+      "id": 10,
+      "status": "running"
+    },
+    {
+      "id": 11,
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "status": "pending"
+    },
+    {
+      "id": 13,
+      "status": "pending"
+    }
+  ],
+  "workers": [
+    {
+      "id": "S1",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-E",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-E",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-E",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-E",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-G, FL-P0-V",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-G, FL-PT-V",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-G, FL-MV-V",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-G, FL-PR-V",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    },
+    {
+      "id": "S3",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-C, FL-P0-X",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-C, FL-PT-X",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-C, FL-MV-X",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-C, FL-PR-X",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    },
+    {
+      "id": "S4",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-A",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-A",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-A",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-A",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    },
+    {
+      "id": "S5",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-D",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-D",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-D",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-D",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    },
+    {
+      "id": "S6",
+      "stages": {
+        "poc": {
+          "composition": "one modular local synthetic composition",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-P0-B, FL-P0-R, FL-P0-T",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "prototype": {
+          "composition": "separate simulated private interfaces",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PT-B, FL-PT-R, FL-PT-T",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "mvp": {
+          "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-MV-B, FL-MV-R, FL-MV-T",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        },
+        "production": {
+          "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+          "contract": "C1\u2013C6 as applicable; see task records",
+          "dependencies": "FL-PR-B, FL-PR-R, FL-PR-T, FL-PR-H, FL-PR-F, FL-PR-TI, FL-PR-RB",
+          "exit_evidence": "Independent scoped positive and forced-negative evidence; verdicts separate and unmeasured.",
+          "cleanup": "Close intake, safe disposition and owned readback; preserve quarantined evidence and access."
+        }
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "FL-P0-B",
+      "worker": "S6",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Bootstrap isolated environment, identity, state and binding inventory",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q8/Q9",
+      "acceptance": "Positive: Verify operator readback and scope using existing resources. Forced-negative: Wrong-scope operator is denied; no Worker is required.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-E",
+      "worker": "S1",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Implement scoped Edge identity and C1 routing with endpoint oracle or explicit parity deferral",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O8 / C1",
+      "gates": "Q1/Q2/Q9",
+      "acceptance": "Positive: Valid scoped caller and replay with current authorization succeed. Forced-negative: Expired, spoofed or foreign caller is denied without existence leak.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S1: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S1: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S1: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-A",
+      "worker": "S4",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Implement project-scoped immutable artifact publication, retrieval and safe collection",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2/O3/O8 / C3",
+      "gates": "Q4/Q6/Q8",
+      "acceptance": "Positive: Verified digest and scoped immutable readback succeed. Forced-negative: Wrong scope, corrupt or missing bytes are denied; hosted lost-put and concurrent pin/GC race remain safe.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S4: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S4: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S4: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-C",
+      "worker": "S3",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Establish canonical target catalog, fixed binding and authoritative epoch acquisition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2/C3",
+      "gates": "Q3/Q4/Q5",
+      "acceptance": "Positive: Read/check verifies live binding, catalog and epoch ordered with rollover. Forced-negative: Wrong binding or stale epoch is denied before grant.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-G",
+      "worker": "S2",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Implement sole metadata authority, review, idempotency, grant, slot, audit, outbox and history",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-E",
+        "FL-P0-A",
+        "FL-P0-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2\u2013O7 / C1/C2/C5",
+      "gates": "Q2\u2013Q4/Q6",
+      "acceptance": "Positive: Current rights and independent approval produce an atomic scoped grant and audit/outbox. Forced-negative: Revocation committed first, stale proof or conflicting key denies; already granted work reconciles.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-D",
+      "worker": "S5",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Implement durable outbox scanner and authenticated IDs-only wakeup",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-G",
+        "FL-P0-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O8 / C4",
+      "gates": "Q3/Q6/Q8",
+      "acceptance": "Positive: Dropped notification is rediscovered from the original outbox ID. Forced-negative: Duplicate, reorder, restart or poison preserves grant and slot; manual trigger cannot call Execution directly.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S5: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S5: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S5: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-X",
+      "worker": "S3",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Verify grant and artifact, target transaction and scoped receipt reconciliation",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-G",
+        "FL-P0-D",
+        "FL-P0-A",
+        "FL-P0-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2\u2013C5",
+      "gates": "Q3\u2013Q5/Q7",
+      "acceptance": "Positive: One allowed effect has a matching target receipt and one history projection. Forced-negative: Same-incarnation epoch rollover aborts old claim/SQL/receipt; lost reply quarantines until late receipt or safe absence and fresh authorization.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-R",
+      "worker": "S6",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Exercise independently fenced recovery and current authority with stage-appropriate fixtures",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-X",
+        "FL-P0-G"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O9 / C6",
+      "gates": "Q7/Q10",
+      "acceptance": "Positive: Matching receipts reconcile and current authority plus fresh proof permit controlled reopen. Forced-negative: Revoked restored approval denies; prod grant winning before dev closure blocks dev change; closure winning denies stale proof.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-V",
+      "worker": "S2",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Review stage evidence and issue separate read/check, controlled-effect and release-eligibility verdicts",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-E",
+        "FL-P0-A",
+        "FL-P0-C",
+        "FL-P0-G",
+        "FL-P0-D",
+        "FL-P0-X",
+        "FL-P0-R"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q1\u2013Q10",
+      "acceptance": "Positive: Independent reviewer accepts only proven scoped cases. Forced-negative: Read/check alone cannot authorize effect or transfer; missing owner/evidence blocks applicable verdict.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-P0-T",
+      "worker": "S6",
+      "stage": "poc",
+      "composition": "one modular local synthetic composition",
+      "implementer": "unassigned",
+      "deliverable": "Retire partial or complete stage inventory after safe disposition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-B"
+      ],
+      "activation": "Activate when B has started, including partial failure; B need not succeed and V/X are not prerequisites.",
+      "requirements": "O9 / C5/C6",
+      "gates": "Q7/Q8/Q10",
+      "acceptance": "Positive: Revoke retired access, read back logical deletion and prove old caller denial. Forced-negative: Unknown effect retains slot, stores, receipt, binding and reconciliation access; unrelated cleanup continues.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-B",
+      "worker": "S6",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Bootstrap isolated environment, identity, state and binding inventory",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-P0-V"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q8/Q9",
+      "acceptance": "Positive: Verify operator readback and scope using existing resources. Forced-negative: Wrong-scope operator is denied; no Worker is required.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-E",
+      "worker": "S1",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Implement scoped Edge identity and C1 routing with endpoint oracle or explicit parity deferral",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O8 / C1",
+      "gates": "Q1/Q2/Q9",
+      "acceptance": "Positive: Valid scoped caller and replay with current authorization succeed. Forced-negative: Expired, spoofed or foreign caller is denied without existence leak.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S1: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S1: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S1: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-A",
+      "worker": "S4",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Implement project-scoped immutable artifact publication, retrieval and safe collection",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2/O3/O8 / C3",
+      "gates": "Q4/Q6/Q8",
+      "acceptance": "Positive: Verified digest and scoped immutable readback succeed. Forced-negative: Wrong scope, corrupt or missing bytes are denied; hosted lost-put and concurrent pin/GC race remain safe.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S4: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S4: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S4: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-C",
+      "worker": "S3",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Establish canonical target catalog, fixed binding and authoritative epoch acquisition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2/C3",
+      "gates": "Q3/Q4/Q5",
+      "acceptance": "Positive: Read/check verifies live binding, catalog and epoch ordered with rollover. Forced-negative: Wrong binding or stale epoch is denied before grant.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-G",
+      "worker": "S2",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Implement sole metadata authority, review, idempotency, grant, slot, audit, outbox and history",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-E",
+        "FL-PT-A",
+        "FL-PT-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2\u2013O7 / C1/C2/C5",
+      "gates": "Q2\u2013Q4/Q6",
+      "acceptance": "Positive: Current rights and independent approval produce an atomic scoped grant and audit/outbox. Forced-negative: Revocation committed first, stale proof or conflicting key denies; already granted work reconciles.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-D",
+      "worker": "S5",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Implement durable outbox scanner and authenticated IDs-only wakeup",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-G",
+        "FL-PT-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O8 / C4",
+      "gates": "Q3/Q6/Q8",
+      "acceptance": "Positive: Dropped notification is rediscovered from the original outbox ID. Forced-negative: Duplicate, reorder, restart or poison preserves grant and slot; manual trigger cannot call Execution directly.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S5: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S5: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S5: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-X",
+      "worker": "S3",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Verify grant and artifact, target transaction and scoped receipt reconciliation",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-G",
+        "FL-PT-D",
+        "FL-PT-A",
+        "FL-PT-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2\u2013C5",
+      "gates": "Q3\u2013Q5/Q7",
+      "acceptance": "Positive: One allowed effect has a matching target receipt and one history projection. Forced-negative: Same-incarnation epoch rollover aborts old claim/SQL/receipt; lost reply quarantines until late receipt or safe absence and fresh authorization.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-R",
+      "worker": "S6",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Exercise independently fenced recovery and current authority with stage-appropriate fixtures",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-X",
+        "FL-PT-G"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O9 / C6",
+      "gates": "Q7/Q10",
+      "acceptance": "Positive: Matching receipts reconcile and current authority plus fresh proof permit controlled reopen. Forced-negative: Revoked restored approval denies; prod grant winning before dev closure blocks dev change; closure winning denies stale proof.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-V",
+      "worker": "S2",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Review stage evidence and issue separate read/check, controlled-effect and release-eligibility verdicts",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-E",
+        "FL-PT-A",
+        "FL-PT-C",
+        "FL-PT-G",
+        "FL-PT-D",
+        "FL-PT-X",
+        "FL-PT-R"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q1\u2013Q10",
+      "acceptance": "Positive: Independent reviewer accepts only proven scoped cases. Forced-negative: Read/check alone cannot authorize effect or transfer; missing owner/evidence blocks applicable verdict.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PT-T",
+      "worker": "S6",
+      "stage": "prototype",
+      "composition": "separate simulated private interfaces",
+      "implementer": "unassigned",
+      "deliverable": "Retire partial or complete stage inventory after safe disposition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-B"
+      ],
+      "activation": "Activate when B has started, including partial failure; B need not succeed and V/X are not prerequisites.",
+      "requirements": "O9 / C5/C6",
+      "gates": "Q7/Q8/Q10",
+      "acceptance": "Positive: Revoke retired access, read back logical deletion and prove old caller denial. Forced-negative: Unknown effect retains slot, stores, receipt, binding and reconciliation access; unrelated cleanup continues.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-B",
+      "worker": "S6",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Bootstrap isolated environment, identity, state and binding inventory",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PT-V"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q8/Q9",
+      "acceptance": "Positive: Verify operator readback and scope using existing resources. Forced-negative: Wrong-scope operator is denied; no Worker is required.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-E",
+      "worker": "S1",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement scoped Edge identity and C1 routing with endpoint oracle or explicit parity deferral",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O8 / C1",
+      "gates": "Q1/Q2/Q9",
+      "acceptance": "Positive: Valid scoped caller and replay with current authorization succeed. Forced-negative: Expired, spoofed or foreign caller is denied without existence leak.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S1: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S1: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S1: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-A",
+      "worker": "S4",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement project-scoped immutable artifact publication, retrieval and safe collection",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2/O3/O8 / C3",
+      "gates": "Q4/Q6/Q8",
+      "acceptance": "Positive: Verified digest and scoped immutable readback succeed. Forced-negative: Wrong scope, corrupt or missing bytes are denied; hosted lost-put and concurrent pin/GC race remain safe.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S4: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S4: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S4: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-C",
+      "worker": "S3",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Establish canonical target catalog, fixed binding and authoritative epoch acquisition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2/C3",
+      "gates": "Q3/Q4/Q5",
+      "acceptance": "Positive: Read/check verifies live binding, catalog and epoch ordered with rollover. Forced-negative: Wrong binding or stale epoch is denied before grant.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-G",
+      "worker": "S2",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement sole metadata authority, review, idempotency, grant, slot, audit, outbox and history",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-E",
+        "FL-MV-A",
+        "FL-MV-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2\u2013O7 / C1/C2/C5",
+      "gates": "Q2\u2013Q4/Q6",
+      "acceptance": "Positive: Current rights and independent approval produce an atomic scoped grant and audit/outbox. Forced-negative: Revocation committed first, stale proof or conflicting key denies; already granted work reconciles.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-D",
+      "worker": "S5",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement durable outbox scanner and authenticated IDs-only wakeup",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-G",
+        "FL-MV-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O8 / C4",
+      "gates": "Q3/Q6/Q8",
+      "acceptance": "Positive: Dropped notification is rediscovered from the original outbox ID. Forced-negative: Duplicate, reorder, restart or poison preserves grant and slot; manual trigger cannot call Execution directly.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S5: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S5: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S5: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-X",
+      "worker": "S3",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Verify grant and artifact, target transaction and scoped receipt reconciliation",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-G",
+        "FL-MV-D",
+        "FL-MV-A",
+        "FL-MV-C"
+      ],
+      "activation": "After read/check qualification, controlled synthetic disposable effect only; no production eligibility implied.",
+      "requirements": "O4/O6/O8 / C2\u2013C5",
+      "gates": "Q3\u2013Q5/Q7",
+      "acceptance": "Positive: One allowed effect has a matching target receipt and one history projection. Forced-negative: Same-incarnation epoch rollover aborts old claim/SQL/receipt; lost reply quarantines until late receipt or safe absence and fresh authorization.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-R",
+      "worker": "S6",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Exercise independently fenced recovery and current authority with stage-appropriate fixtures",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-X",
+        "FL-MV-G"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O9 / C6",
+      "gates": "Q7/Q10",
+      "acceptance": "Positive: Matching receipts reconcile and current authority plus fresh proof permit controlled reopen. Forced-negative: Revoked restored approval denies; prod grant winning before dev closure blocks dev change; closure winning denies stale proof.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-V",
+      "worker": "S2",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Review stage evidence and issue separate read/check, controlled-effect and release-eligibility verdicts",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-E",
+        "FL-MV-A",
+        "FL-MV-C",
+        "FL-MV-G",
+        "FL-MV-D",
+        "FL-MV-X",
+        "FL-MV-R"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q1\u2013Q10",
+      "acceptance": "Positive: Independent reviewer accepts only proven scoped cases. Forced-negative: Read/check alone cannot authorize effect or transfer; missing owner/evidence blocks applicable verdict.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-MV-T",
+      "worker": "S6",
+      "stage": "mvp",
+      "composition": "isolated hosted S1\u2013S3; S4/S5 embedded; S6 operator",
+      "implementer": "unassigned",
+      "deliverable": "Retire partial or complete stage inventory after safe disposition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-B"
+      ],
+      "activation": "Activate when B has started, including partial failure; B need not succeed and V/X are not prerequisites.",
+      "requirements": "O9 / C5/C6",
+      "gates": "Q7/Q8/Q10",
+      "acceptance": "Positive: Revoke retired access, read back logical deletion and prove old caller denial. Forced-negative: Unknown effect retains slot, stores, receipt, binding and reconciliation access; unrelated cleanup continues.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-B",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Bootstrap isolated environment, identity, state and binding inventory",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-MV-V"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q8/Q9",
+      "acceptance": "Positive: Verify operator readback and scope using existing resources. Forced-negative: Wrong-scope operator is denied; no Worker is required.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-E",
+      "worker": "S1",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement scoped Edge identity and C1 routing with endpoint oracle or explicit parity deferral",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O8 / C1",
+      "gates": "Q1/Q2/Q9",
+      "acceptance": "Positive: Valid scoped caller and replay with current authorization succeed. Forced-negative: Expired, spoofed or foreign caller is denied without existence leak.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S1: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S1: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S1: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-A",
+      "worker": "S4",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement project-scoped immutable artifact publication, retrieval and safe collection",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2/O3/O8 / C3",
+      "gates": "Q4/Q6/Q8",
+      "acceptance": "Positive: Verified digest and scoped immutable readback succeed. Forced-negative: Wrong scope, corrupt or missing bytes are denied; hosted lost-put and concurrent pin/GC race remain safe.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S4: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S4: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S4: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-C",
+      "worker": "S3",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Establish canonical target catalog, fixed binding and authoritative epoch acquisition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-B"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O4/O6/O8 / C2/C3",
+      "gates": "Q3/Q4/Q5",
+      "acceptance": "Positive: Read/check verifies live binding, catalog and epoch ordered with rollover. Forced-negative: Wrong binding or stale epoch is denied before grant.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-G",
+      "worker": "S2",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement sole metadata authority, review, idempotency, grant, slot, audit, outbox and history",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-E",
+        "FL-PR-A",
+        "FL-PR-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O2\u2013O7 / C1/C2/C5",
+      "gates": "Q2\u2013Q4/Q6",
+      "acceptance": "Positive: Current rights and independent approval produce an atomic scoped grant and audit/outbox. Forced-negative: Revocation committed first, stale proof or conflicting key denies; already granted work reconciles.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-D",
+      "worker": "S5",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Implement durable outbox scanner and authenticated IDs-only wakeup",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-G",
+        "FL-PR-C"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O8 / C4",
+      "gates": "Q3/Q6/Q8",
+      "acceptance": "Positive: Dropped notification is rediscovered from the original outbox ID. Forced-negative: Duplicate, reorder, restart or poison preserves grant and slot; manual trigger cannot call Execution directly.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S5: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S5: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S5: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-X",
+      "worker": "S3",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Verify grant and artifact, target transaction and scoped receipt reconciliation",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-G",
+        "FL-PR-D",
+        "FL-PR-A",
+        "FL-PR-C",
+        "FL-PR-F"
+      ],
+      "activation": "Live effect only after independently accepted PR-F fence and transfer receipts; read/check does not satisfy effect gate.",
+      "requirements": "O4/O6/O8 / C2\u2013C5",
+      "gates": "Q3\u2013Q5/Q7",
+      "acceptance": "Positive: One allowed effect has a matching target receipt and one history projection. Forced-negative: Same-incarnation epoch rollover aborts old claim/SQL/receipt; lost reply quarantines until late receipt or safe absence and fresh authorization.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S3: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S3: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S3: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-R",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Exercise independently fenced recovery and current authority with stage-appropriate fixtures",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-X",
+        "FL-PR-G"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O9 / C6",
+      "gates": "Q7/Q10",
+      "acceptance": "Positive: Matching receipts reconcile and current authority plus fresh proof permit controlled reopen. Forced-negative: Revoked restored approval denies; prod grant winning before dev closure blocks dev change; closure winning denies stale proof.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-V",
+      "worker": "S2",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Review stage evidence and issue separate read/check, controlled-effect and release-eligibility verdicts",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-E",
+        "FL-PR-A",
+        "FL-PR-C",
+        "FL-PR-G",
+        "FL-PR-D",
+        "FL-PR-X",
+        "FL-PR-R"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q1\u2013Q10",
+      "acceptance": "Positive: Independent reviewer accepts only proven scoped cases. Forced-negative: Read/check alone cannot authorize effect or transfer; missing owner/evidence blocks applicable verdict.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S2: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S2: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S2: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-T",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Retire partial or complete stage inventory after safe disposition",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-B"
+      ],
+      "activation": "Activate when B has started, including partial failure; B need not succeed and V/X are not prerequisites.",
+      "requirements": "O9 / C5/C6",
+      "gates": "Q7/Q8/Q10",
+      "acceptance": "Positive: Revoke retired access, read back logical deletion and prove old caller denial. Forced-negative: Unknown effect retains slot, stores, receipt, binding and reconciliation access; unrelated cleanup continues.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-H",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Establish production readiness and independent emergency containment before transfer",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-E",
+        "FL-PR-A",
+        "FL-PR-C",
+        "FL-PR-G",
+        "FL-PR-D",
+        "FL-MV-V",
+        "FL-MV-R"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O1\u2013O9 / C1\u2013C6",
+      "gates": "Q2\u2013Q10",
+      "acceptance": "Positive: Matching MVP effect and recovery evidence, current rights, bindings and executable rollback are independently accepted. Forced-negative: Missing scope, owner, evidence or containment keeps intake closed.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-F",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Fence incumbent metadata and target writers, reconcile grants and transfer ownership",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-H"
+      ],
+      "activation": "All hard prerequisites accepted within matching operation, revision, environment and scope.",
+      "requirements": "O6/O8/O9 / C2/C5/C6",
+      "gates": "Q3/Q4/Q7/Q9",
+      "acceptance": "Positive: Independent fence receipts and safe disposition precede verified successor identity and epoch. Forced-negative: Unverified fence or in-flight grant prevents transfer and live effects.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-TI",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Retire incumbent only after transfer and accepted bounded operation",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-F",
+        "FL-PR-X",
+        "FL-PR-V"
+      ],
+      "activation": "Success-only: F, bounded X and V accepted; safe disposition and independent denial required.",
+      "requirements": "O8/O9 / C5/C6",
+      "gates": "Q7/Q8/Q9",
+      "acceptance": "Positive: Independent old-writer denial and successor sole ownership with retained evidence. Forced-negative: Unresolved effect or missing transfer receipt blocks retirement.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    },
+    {
+      "id": "FL-PR-RB",
+      "worker": "S6",
+      "stage": "production",
+      "composition": "separate S1\u2013S3; S4/S5 embedded; S6 separately authorized operator",
+      "implementer": "unassigned",
+      "deliverable": "Contain failed transfer or authorized reversal and reconcile before reopening a writer",
+      "consumers": "next dependent tasks and independent reviewer",
+      "depends_on": [
+        "FL-PR-F"
+      ],
+      "activation": "Activate when F has started and transfer fails/is incomplete, post-transfer fault occurs, or authorized reversal is requested; F/X/V need not succeed.",
+      "requirements": "O8/O9 / C5/C6",
+      "gates": "Q3/Q7/Q9",
+      "acceptance": "Positive: Independently re-fence, resolve effects and freshly authorize verified sole owner. Forced-negative: Unresolved grant or uncertain ownership keeps writes closed; old binary does not undo SQL.",
+      "evidence": "Producer: task implementer unassigned; independent reviewer unassigned. Future evidence path to be assigned; record tested revision, environment, actor, scope, actual result and cleanup receipt; no result yet.",
+      "cleanup_before": "Custodian S6: inventory partial/current resources, identities, holds, scoped evidence and rollback; verify isolation and prerequisites.",
+      "cleanup_during": "Custodian S6: restrict access, record redacted audit/evidence and preserve slot, stores, receipts, binding and scoped reconciliation access for uncertainty.",
+      "cleanup_after": "Custodian S6: after safe disposition revoke/remove eligible resources and verify denial/readback; retain unresolved items and custody; unrelated cleanup may proceed.",
+      "retirement": "See owned retirement inventory; retain required evidence and access until safe disposition."
+    }
+  ],
+  "changed_paths": [
+    "docs/design/flarebase/index.md",
+    "docs/design/flarebase/tasks/index.md",
+    "docs/design/flarebase/tasks/manifest.json"
+  ],
+  "support_dependencies": []
+}
