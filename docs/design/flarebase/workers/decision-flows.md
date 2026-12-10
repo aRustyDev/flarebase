@@ -34,15 +34,15 @@ flowchart TD
   C -- No --> Q
   C -- Yes --> D[Batch: aborting epoch guard, claim, SQL, receipt]
   D --> E{Matching receipt?}
-  E -- Yes --> F[Verify receipt and project history]
+  E -- Yes --> F[Verify receipt, project history and release slot]
   E -- No --> G{Proved abort or independent fence and absence?}
   G -- No --> Q
   G -- Yes --> H[Resolve old attempt; require fresh authorization]
   Q --> I[Reconcile without blind retry]
-  I --> G
+  I --> E
 ```
 
-The preflight comparison does not replace the aborting guard inside the target batch. An epoch change between preflight and batch must abort. An absent receipt while work may still be in flight remains uncertain. A new epoch requires a fresh grant after safe resolution.
+The preflight comparison does not replace the aborting guard inside the target batch. An epoch change between preflight and batch must abort. A late matching receipt found during reconciliation resolves the existing attempt through verification and slot release. An absent receipt while work may still be in flight remains uncertain and quarantined. A new epoch requires a fresh grant after safe resolution.
 
 ## Metadata restore across revocation
 
