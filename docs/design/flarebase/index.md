@@ -11,5 +11,6 @@
 - [Runtime tradeoffs and qualification](runtime/index.md)
 - [Reconciled stage design](stages/index.md)
 - [Role-stage task graph](tasks/index.md)
+- [Delivery roadmap](roadmap/index.md)
 
 The proposed system controls migrations on preconfigured D1 targets. The first useful slice uses a synthetic scoped caller, one disposable bound target and one allowlisted migration, including a target receipt, stale-approval and scope denial, invalid-SQL rollback, and lost-response lookup. Nothing in this bundle authorizes actual provisioning or execution.
