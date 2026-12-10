@@ -94,3 +94,27 @@ stateDiagram-v2
 ```
 
 Pause, cancellation or revocation committed before grant blocks admission; after grant, work may finish and must reconcile. State names are design vocabulary, not an implemented API.
+
+## Dev restore and production admission ordering
+
+```mermaid
+sequenceDiagram
+  actor R as Recovery operator
+  participant G as Governance
+  participant M as Metadata D1
+  participant D as Dev target
+  participant P as Production admission
+  P->>D: Read live predecessor proof
+  R->>G: Request dev restore or rebind
+  G->>M: Atomically close prod admission and advance generation
+  M-->>G: Closure committed
+  G->>G: Fence dev and resolve earlier prod grants
+  R->>D: Restore or rebind after safe disposition
+  P->>M: Attempt grant with old proof and generation
+  M-->>P: Deny if closure committed first
+  R->>D: Verify live binding, incarnation and receipt
+  R->>G: Submit fresh scoped proof
+  G->>M: Record new generation proof and reopen
+```
+
+If the production grant commits first, it is already granted: the operator must safely drain or reconcile it before changing dev. The proposed atomic comparison and fencing require qualification. Metadata restoration additionally requires current independent authorization and controls or invalidation and fresh authorization as described in [the recovery protocol](seams.md#restore-authorization-and-predecessor-ordering).
