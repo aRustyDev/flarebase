@@ -1,0 +1,13 @@
+# S6 Recovery operator role
+
+[Role index](index.md) · [Ordering and authority](../seams.md#restore-authorization-and-predecessor-ordering) · [Flows](contracts-flows.md)
+
+**Caller and authority.** A separately authorized operator performs O9 through guarded control-plane and Governance operations; this is not a mandatory runtime service. Scope provisioning credentials, application identity and runtime bindings separately. Fence metadata and target writers independently and close admission before restore, cutover or retirement. Verify original project scope, target/version/hash/attempt, receipt and live target binding/incarnation; unresolved work remains quarantined.
+
+**Metadata recovery.** Restored membership, approval and control records may predate revocation. Remain closed until an independently retained current authorization/control source is qualified and reconciled to a new recovery generation, or invalidate all restored approvals, establish current membership/control from a separately trusted source and require new independent approvals and operator authorization. If current rights and controls cannot be established, remain closed. Reconcile both databases and artifacts before reopening; no cross-database atomicity is implied.
+
+**Dev restore/rebind.** Atomically close dependent production admission and advance the predecessor generation in the authority used by grants; confirm commit, fence dev and safely resolve already granted production work before changing dev. Verify the new live binding, incarnation and scoped receipt; atomically publish new generation proof before reopening. Production grants atomically compare open flag/generation/proof; test both orderings and the live-read-to-grant race. Out-of-band change remains outside supported operation until detection/fencing is qualified.
+
+**Operating and lifecycle.** Readiness to reopen requires current authorization, proven fences, resolved effects, matching bindings and fresh predecessor proof. If any is unavailable, stay closed. Record durable recovery audit through Governance; redact operational logs. Rehearse isolated export/import into a distinct disposable database and separately fenced in-place Time Travel; it is not cloning. Follow [bootstrap/cleanup](../evidence.md), verify provider readback and retention, and keep metadata, target, artifact and whole-account recovery distinct. No RPO/RTO or hosted recovery test is established; Q2–Q4/Q7–Q10 remain open.
+
+[Recovery decision flows](decision-flows.md#metadata-restore-across-revocation) cover restored authorization and dev restore versus production grant. Epoch rollover must preserve the immutable expected epoch of existing grants and reconcile their outcomes before a fresh authorized grant.

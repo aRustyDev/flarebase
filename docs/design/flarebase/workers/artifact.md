@@ -1,0 +1,9 @@
+# S4 Artifact role, embedded in Governance
+
+[Role index](index.md) · [Contracts](contracts-flows.md#contract-records)
+
+**Caller and authority.** Only Governance invokes this private project-scoped role on behalf of an authorized Edge command or a grant-bound Execution request (O2–O3/O8). Inline bounded D1 content is a PoC candidate; R2 is a conditional target. The role may write immutable digest-addressed bytes, while Governance alone publishes authoritative metadata references. Executor receives bytes through Governance and verifies the digest. Publication and access require the same project scope and digest; responses must not expose whether another project's digest exists.
+
+**Publish and cleanup.** Verify scope and content digest before immutable conditional creation, then publish metadata reference in a separate metadata transaction. This is not atomic across R2 and D1: failed publication can leave an orphan, and duplicate requests must verify existing bytes rather than overwrite. Garbage collection must use a qualified grace period and recheck references and concurrent publication immediately before deletion; keep ambiguous objects until safe. Exact concurrency, storage guarantees, retention and reference counting remain open Q6/Q8. Missing or mismatched bytes block execution.
+
+**Operations.** Healthy means serving requests; ready requires scoped authorization, storage access and integrity checks. Emit redacted telemetry; Governance writes product audit. Recovery restores or rehydrates exact scoped bytes and verifies digest before grant use; otherwise keep dependent work blocked. Deploy readers before writers and retain compatible digest formats during migration. Provision/cleanup through [bootstrap](../evidence.md); no hosted integrity, garbage collection or deletion guarantee is claimed.
