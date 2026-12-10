@@ -24,7 +24,8 @@ flowchart LR
   Gov -->|grant and outbox| Meta[(Metadata D1)]
   Gov --> Art[S4 Artifact role]
   Art --> Store[(Artifact bytes)]
-  Scan[S5 Scheduler] -->|C4 wakeup| Ex[S3 Execution]
+  Scan[S5 Scheduler] -->|read outbox IDs| Gov
+  Scan -->|C4 wakeup| Ex[S3 Execution]
   Ex -->|C2 and C3 fetch| Gov
   Ex -->|guard, claim, SQL, receipt| Target[(Target D1)]
   Ex -->|C5 outcome| Gov
@@ -48,7 +49,10 @@ sequenceDiagram
   G->>M: Atomic checks, grant, slot, audit and outbox
   G-->>B: Requested handle or grant
   B-->>C: Scoped response
-  S->>M: Rediscover pending ID
+  S->>G: Request pending outbox IDs
+  G->>M: Read pending outbox
+  M-->>G: Pending IDs
+  G-->>S: Scoped pending IDs
   S->>E: C4 IDs only wakeup
   E->>G: Fetch C2 grant and C3 artifact
   G-->>E: Scoped grant and bytes
@@ -74,13 +78,27 @@ sequenceDiagram
   actor R as Reviewer or operator
   participant G as Governance
   participant M as Metadata authority
+  participant S as Scheduler
   participant E as Execution
-  R->>G: Revoke, pause or cancel
-  G->>M: Commit control generation change
-  G->>M: Attempt grant with previous generation
-  M-->>G: Deny when control change committed first
-  Note over G,M: If grant commits first it remains granted work
-  G->>E: Existing grant may complete and reconcile
+  alt Control change commits first
+    R->>G: Revoke, pause or cancel
+    G->>M: Commit control generation change
+    G->>M: Attempt grant with previous generation
+    M-->>G: Deny stale admission
+  else Grant commits first
+    G->>M: Atomically commit grant and outbox
+    M-->>G: Existing grant committed
+    R->>G: Revoke, pause or cancel
+    G->>M: Commit control generation change
+    S->>G: Request pending outbox IDs
+    G->>M: Read pending outbox
+    M-->>G: Pending IDs
+    G-->>S: Scoped pending IDs
+    S->>E: C4 IDs-only wakeup
+    E->>G: Fetch existing grant
+    G-->>E: Scoped existing grant
+    Note over E: Already granted work may finish and reconcile
+  end
 ```
 
 ## Metadata restore across revocation

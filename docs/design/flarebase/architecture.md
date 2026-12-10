@@ -15,7 +15,7 @@ flowchart LR
     Gov -->|scoped artifact access| Art[S4 embedded artifact role]
     Art --> R2[(R2 or bounded inline bytes)]
     Sched[S5 embedded scanner] -->|rediscover outbox IDs| Gov
-    Gov -->|IDs-only wakeup| Exec[S3 Execution]
+    Sched -->|C4 IDs-only wakeup| Exec[S3 Execution]
     Exec -->|fetch grant and scoped artifact| Gov
     Exec --> Coord[Per-target coordinator]
     Coord --> Target[(Bound target D1 and ledger)]
@@ -40,11 +40,16 @@ sequenceDiagram
   G->>M: Record request and atomically revalidate all admission predicates
   alt Admission denied
     M-->>G: Denial or stale input
-    G-->>C: Denial
+    G-->>E: Denial
+    E-->>C: Scoped denial
   else Admission granted
     M-->>G: Durable grant, target slot and outbox
-    G-->>C: Grant or lookup handle
-    S->>M: Rediscover pending outbox IDs
+    G-->>E: Grant or lookup handle
+    E-->>C: Scoped response
+    S->>G: Request pending outbox IDs
+    G->>M: Read pending outbox
+    M-->>G: Pending IDs
+    G-->>S: Scoped pending IDs
     S->>X: IDs-only wakeup, retry if lost
     X->>G: Fetch scoped grant and artifact by digest
     G-->>X: Authorized grant and artifact bytes
@@ -88,12 +93,15 @@ stateDiagram-v2
   Applying --> Failed: proven abort
   Applying --> Uncertain: lost reply or possible in-flight batch
   Uncertain --> Verified: matching receipt
-  Uncertain --> Retryable: independent fence and verified absence
+  Uncertain --> Disposed: independent fence and verified absence
   Uncertain --> Failed: proved abort
-  Retryable --> Applying: fresh authorized attempt
+  Disposed --> FreshRequested: new attempt after disposition
+  Failed --> FreshRequested: new attempt after disposition
+  FreshRequested --> FreshGranted: fresh atomic authorization and grant
+  FreshGranted --> Applying: dispatch new grant
 ```
 
-Pause, cancellation or revocation committed before grant blocks admission; after grant, work may finish and must reconcile. State names are design vocabulary, not an implemented API.
+Pause, cancellation or revocation committed before grant blocks admission; after grant, work may finish and must reconcile. FreshRequested and FreshGranted represent a distinct attempt with a new grant, never a transition that reauthorizes the old grant. State names are design vocabulary, not an implemented API.
 
 ## Dev restore and production admission ordering
 
