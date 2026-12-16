@@ -238,3 +238,8 @@ Every record names an accountable role, but the person is **unassigned**. Eviden
 **Provider sources:** [Workers Wasm](https://developers.cloudflare.com/workers/runtime-apis/webassembly/) and [Workers timers](https://developers.cloudflare.com/workers/runtime-apis/performance/).
 
 **Fallback and reconsideration:** Retain qualified baseline or hold candidate; quarantine if effect may have started. Revisit on: Host API, toolchain, workload or validated cost/performance evidence changes. Related records: [ADR-005](#adr-005), [ADR-006](#adr-006), [ADR-013](#adr-013).
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+OBS-v1 is the portfolio development requirement. Retain stronger service-specific restrictions. Any prohibited signal needs a reviewed alternative with an owner, test receipt and review trigger. Existing proposed sink and release decisions keep their status. See [Flarebase OBS-v1](../observability.md#dec-obs-v1).

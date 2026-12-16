@@ -136,3 +136,8 @@ Before every milestone the assigned operator must verify isolated local or accou
 The stage T records own fixture identities/stores/routes, inline or object copies, scanner/delivery paths, shims/hooks/target bindings, exports, diagnostics, state, backups and client-copy inventory; [FL-PR-TI](../tasks/index.md#fl-pr-ti--retire-incumbent-only-after-transfer-and-accepted-bounded-operation) owns success-only incumbent retirement. Each handoff records named custodian, successor, replacement condition, rollback protection and independent retirement receipt. Inline persists if qualified and is retired only if superseded with verified scoped bytes, pins and holds. Recheck concurrent publication and recovery before collection. D1 undelete and other provider retention are separate from logical deletion.
 
 JS/TS, full Rust Workers and bounded Rust/Wasm kernels remain conditional candidates; all Wasm is Rust. Qualify contract and authority parity, host APIs, security, traps and matching runtime/cost evidence. No runtime winner follows from this roadmap. Optional transports, larger target scope, additional engine or endpoint compatibility, whole-account recovery, limits and performance claims need separate evidence and a decision; absent evidence retain the bounded supported fallback.
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+Require the Observed checkpoint for each working slice before refinement and at each stage exit. Schedule isolated hosted observation at first deployment and by Prototype exit for serving Workers. Keep pilot and release gates separate. See [Flarebase OBS-v1](../observability.md#task-observe).
