@@ -29,3 +29,8 @@ All objects below are synthetic v1 proposals, scoped to a project and environmen
 | Infrastructure state, secrets and recovery exports; scoped provisioning/recovery operator and evidence custodian | State and exports may reveal sensitive identifiers or data; encrypt and restrict, record locations and lifecycle. Export/import into a different disposable target is a separate rehearsal from in-place restore. Holds and retained copies survive logical resource deletion. |
 
 Do not infer a unified residency guarantee across Workers, D1, R2, DO, delivery services, telemetry, or exports. Record processing, primary/replica storage and backup/export location separately and qualify each. A logical deletion or local cleanup is not evidence that every retained provider or downstream copy is erased. See [stage cleanup](lifecycle.md).
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+Carry opaque correlation across the listed boundaries. Inspect automatic capture, exports and retry links with synthetic markers. Treat diagnostic copies as restricted, with sampled records separate from durable audit. See [Flarebase OBS-v1](../observability.md#task-observe).

@@ -568,3 +568,8 @@ Every stage T task owns these records within its inventory; PR-TI owns successfu
 ## Coverage and review gate
 
 E covers O1–O8/C1; A O2/O3/O8/C3; C O4/O6/O8/C2/C3; G O2–O7/C1/C2/C5; D O8/C4; X O4/O6/O8/C2–C5; R and T O9/C5/C6. Q1–Q10 and per-stage scoped evidence are in the records. Each track advances working, observed, refined, assured, secured, tuned and extended while enforcing minimum security at first effect. O7 acceptance explicitly bounds parent traversal and detects cycles; Q5 forces reserved-ledger, epoch and transaction-control denial; Q10 separates four loss domains and local versus hosted recovery drills. Successor bootstrap receives acknowledged versioned evidence, cleanup receipt and named custody, without blocking partial-failure T activation. A fresh independent reviewer must assess the exact candidate revision, graph and failure/cleanup paths before roadmap derivation; no verdict has been recorded.
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+For each applicable task, add the matching role check after working behavior and before refinement. Include independent evidence of success, fault, recovery, signal safety and cleanup. A failed observation holds the affected path. See [Flarebase OBS-v1](../observability.md#task-observe).

@@ -16,3 +16,8 @@ These are proposed private contracts and deployment roles, not an implemented AP
 [Shared contracts and flows](contracts-flows.md) and [decision flowcharts](decision-flows.md) define crossing identities, synthetic record shapes, failure sequences and fence state. [System architecture](../architecture.md) contains deployment, primary sequence, plan and attempt states, and dev restore ordering. [Bootstrap and source scope](../evidence.md) distinguish self-service proposals from verified behavior.
 
 Common rules: no raw SQL, token, artifact bytes or personal data in telemetry; use scoped opaque identifiers, outcome and bounded reason codes. Durable product audit is written by Governance in its metadata transaction, not inferred from logs. Version contracts; deploy additive readers before writers and drain mixed epochs for breaking changes. Never claim readiness while mandatory policy, bindings, authoritative store or recovery fence cannot be verified. Owners must qualify provider limits, scoped provisioning credentials, self-service teardown and disposal readback; unsupported capabilities remain blocked without provider intervention. Every proposed hosted experiment remains open.
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+Each active role inherits the stage-specific signal contract and operation proof. Embedded work uses the serving host. Preserve explicitly disabled roles and document their activation gate. See [Flarebase OBS-v1](../observability.md#task-observe).

@@ -44,3 +44,8 @@ Each capability is a project/environment-scoped policy decision in Governance; i
 | Stage operator / O6/O8 | Request ordered admission, pause/cancel and inspect scoped attempts; grant still requires all atomic checks. | Deny stale review, generation, epoch or missing predecessor; resolve/review rather than override. |
 | Recovery operator / O9 | Invoke scoped guarded recovery with independent control-plane authority and current authorization. | No application role alone grants provider restore; remain fenced when current authority or evidence is unavailable. |
 | Scope administrator / policy setup | Manage project membership and policy under separately authorized administration. | Prevent self-escalation and cross-scope administration; issuer/delegation and audit requirements unassigned. |
+
+<!-- OBS-v1 -->
+## Worker observability acceptance
+
+Inventory the deployer, scoped observer, independent reviewer and sink custodian. Test intended query access and foreign denial, record sampling and retention, then restore grants and verify disposal. See [Flarebase OBS-v1](../observability.md#task-observe).
